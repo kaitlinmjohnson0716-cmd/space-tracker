@@ -740,5 +740,5 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-11-28,provider:rocket-lab,Rocket Lab,launches,provider,New Zealand,0,0,33.0,,
 2026-11-28,provider:skyroot-aerospace,Skyroot Aerospace,launches,provider,India,0,0,33.0,,
 2026-11-28,provider:space-one,Space One,launches,provider,Japan,0,0,55.25,,
-2026-11-28,provider:spacex,SpaceX,launches,provider,USA,4,4,1.19,,
+2026-11-28,provider:spacex,SpaceX,launches,provider,USA,4,4,1.35,,
 2026-11-28,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,0,47.0,,
