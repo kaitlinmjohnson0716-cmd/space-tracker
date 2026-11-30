@@ -101,3 +101,5 @@ date,run_time,source,ok,count,error
 2026-11-29,2026-11-29T15:29:28Z,crew,true,13,
 2026-11-30,2026-11-30T00:17:46Z,launches,true,19,
 2026-11-30,2026-11-30T00:17:46Z,crew,true,10,
+2026-11-30,2026-11-30T19:03:49Z,launches,true,19,
+2026-11-30,2026-11-30T19:03:49Z,crew,true,10,
