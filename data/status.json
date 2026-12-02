@@ -1,20 +1,21 @@
 {
-  "run_time": "2026-12-02T02:14:51Z",
+  "run_time": "2026-12-02T15:08:01Z",
   "first_run_date": "2026-11-05",
   "days_with_success": 28,
-  "items": 30,
+  "items": 29,
   "new_today": [
     "provider:astra-space",
     "provider:blue-origin"
   ],
   "gone_today": [
-    "provider:cas-space"
+    "provider:cas-space",
+    "provider:isar-aerospace"
   ],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "name": "crew",
