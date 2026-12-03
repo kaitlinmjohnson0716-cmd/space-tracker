@@ -1,9 +1,11 @@
 {
-  "run_time": "2026-12-03T07:07:11Z",
+  "run_time": "2026-12-03T19:32:22Z",
   "first_run_date": "2026-11-05",
   "days_with_success": 29,
-  "items": 28,
-  "new_today": [],
+  "items": 29,
+  "new_today": [
+    "provider:russian-federal-space-agency-roscosmos"
+  ],
   "gone_today": [
     "provider:expace"
   ],
@@ -11,7 +13,7 @@
     {
       "name": "launches",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "crew",
