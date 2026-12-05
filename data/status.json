@@ -1,14 +1,10 @@
 {
-  "run_time": "2026-12-04T14:45:42Z",
+  "run_time": "2026-12-05T00:59:00Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 30,
+  "days_with_success": 31,
   "items": 29,
-  "new_today": [
-    "provider:japan-aerospace-exploration-agency"
-  ],
-  "gone_today": [
-    "provider:russian-federal-space-agency-roscosmos"
-  ],
+  "new_today": [],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
