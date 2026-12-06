@@ -948,16 +948,16 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-12-05,provider:space-one,Space One,launches,provider,Japan,0,0,48.25,,
 2026-12-05,provider:spacex,SpaceX,launches,provider,USA,3,15,0.82,,
 2026-12-05,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,0,40.0,,
-2026-12-06,astro:582,Jessica Watkins,crew,astronaut,National Aeronautics and Space Administration,,,,235.53,0.0
-2026-12-06,astro:642,Joshua Kutryk,crew,astronaut,Canadian Space Agency,,,,64.99,14.17
-2026-12-06,astro:649,Anna Kikina,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,301.42,0.0
-2026-12-06,astro:650,Pyotr Dubrov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,499.16,29.82
-2026-12-06,astro:684,Tang Hongbo,crew,astronaut,China National Space Administration,,,,290.06,22.22
-2026-12-06,astro:710,Luke Delaney,crew,astronaut,National Aeronautics and Space Administration,,,,64.99,0.0
-2026-12-06,astro:713,Anil Menon,crew,astronaut,National Aeronautics and Space Administration,,,,144.01,33.65
-2026-12-06,astro:764,Zhu Yangzhu,crew,astronaut,China National Space Administration,,,,348.94,13.4
-2026-12-06,astro:915,Sergey Teteryatnikov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,64.99,0.0
-2026-12-06,astro:925,Wu Yi,crew,astronaut,China National Space Administration,,,,10.61,0.0
+2026-12-06,astro:582,Jessica Watkins,crew,astronaut,National Aeronautics and Space Administration,,,,236.53,0.0
+2026-12-06,astro:642,Joshua Kutryk,crew,astronaut,Canadian Space Agency,,,,65.99,14.17
+2026-12-06,astro:649,Anna Kikina,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,302.42,0.0
+2026-12-06,astro:650,Pyotr Dubrov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,500.16,29.82
+2026-12-06,astro:684,Tang Hongbo,crew,astronaut,China National Space Administration,,,,291.05,22.22
+2026-12-06,astro:710,Luke Delaney,crew,astronaut,National Aeronautics and Space Administration,,,,65.99,0.0
+2026-12-06,astro:713,Anil Menon,crew,astronaut,National Aeronautics and Space Administration,,,,145.0,33.65
+2026-12-06,astro:764,Zhu Yangzhu,crew,astronaut,China National Space Administration,,,,349.94,13.4
+2026-12-06,astro:915,Sergey Teteryatnikov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,65.99,0.0
+2026-12-06,astro:925,Wu Yi,crew,astronaut,China National Space Administration,,,,11.61,0.0
 2026-12-06,provider:agency-for-defense-development,Agency for Defense Development,launches,provider,Sea Launch,0,1,25.0,,
 2026-12-06,provider:arianespace,Arianespace,launches,provider,French Guiana,0,1,12.03,,
 2026-12-06,provider:astra-space,Astra Space,launches,provider,USA,0,0,56.0,,
