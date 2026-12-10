@@ -1,15 +1,20 @@
 {
-  "run_time": "2026-12-10T07:38:23Z",
+  "run_time": "2026-12-10T22:33:08Z",
   "first_run_date": "2026-11-05",
   "days_with_success": 36,
-  "items": 29,
-  "new_today": [],
-  "gone_today": [],
+  "items": 30,
+  "new_today": [
+    "provider:cas-space",
+    "provider:russian-space-forces"
+  ],
+  "gone_today": [
+    "provider:china-rocket-co-ltd"
+  ],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 19
+      "count": 20
     },
     {
       "name": "crew",
