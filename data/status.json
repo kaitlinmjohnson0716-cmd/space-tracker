@@ -1,11 +1,9 @@
 {
-  "run_time": "2026-12-09T20:48:51Z",
+  "run_time": "2026-12-10T07:38:23Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 35,
+  "days_with_success": 36,
   "items": 29,
-  "new_today": [
-    "provider:china-rocket-co-ltd"
-  ],
+  "new_today": [],
   "gone_today": [],
   "sources": [
     {
