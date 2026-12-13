@@ -1,13 +1,10 @@
 {
-  "run_time": "2026-12-12T22:02:23Z",
+  "run_time": "2026-12-13T07:34:27Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 38,
+  "days_with_success": 39,
   "items": 28,
   "new_today": [],
-  "gone_today": [
-    "provider:european-space-agency",
-    "provider:russian-space-forces"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
