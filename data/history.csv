@@ -1178,3 +1178,31 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-12-13,provider:space-one,Space One,launches,provider,Japan,0,0,40.25,,
 2026-12-13,provider:spacex,SpaceX,launches,provider,USA,4,13,1.09,,
 2026-12-13,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,0,32.0,,
+2026-12-14,astro:582,Jessica Watkins,crew,astronaut,National Aeronautics and Space Administration,,,,243.51,0.0
+2026-12-14,astro:642,Joshua Kutryk,crew,astronaut,Canadian Space Agency,,,,72.97,14.17
+2026-12-14,astro:649,Anna Kikina,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,309.4,0.0
+2026-12-14,astro:650,Pyotr Dubrov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,507.14,29.82
+2026-12-14,astro:684,Tang Hongbo,crew,astronaut,China National Space Administration,,,,298.04,22.22
+2026-12-14,astro:710,Luke Delaney,crew,astronaut,National Aeronautics and Space Administration,,,,72.97,0.0
+2026-12-14,astro:713,Anil Menon,crew,astronaut,National Aeronautics and Space Administration,,,,151.99,33.65
+2026-12-14,astro:764,Zhu Yangzhu,crew,astronaut,China National Space Administration,,,,356.92,13.4
+2026-12-14,astro:915,Sergey Teteryatnikov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,72.97,0.0
+2026-12-14,astro:925,Wu Yi,crew,astronaut,China National Space Administration,,,,18.59,0.0
+2026-12-14,provider:agency-for-defense-development,Agency for Defense Development,launches,provider,Sea Launch,0,1,17.0,,
+2026-12-14,provider:arianespace,Arianespace,launches,provider,French Guiana,1,1,4.03,,
+2026-12-14,provider:astra-space,Astra Space,launches,provider,USA,0,0,48.0,,
+2026-12-14,provider:avio-s-p-a,Avio S.p.A,launches,provider,French Guiana,0,1,9.41,,
+2026-12-14,provider:blue-origin,Blue Origin,launches,provider,USA,0,0,48.0,,
+2026-12-14,provider:cas-space,CAS Space,launches,provider,Haiyang Oriental Spaceport,1,1,2.14,,
+2026-12-14,provider:china-aerospace-science-and-technology-corporation,China Aerospace Science and Technology Corporation,launches,provider,People's Republic of China,3,5,0.31,,
+2026-12-14,provider:deep-blue-aerospace,Deep Blue Aerospace,launches,provider,Haiyang Oriental Spaceport,0,1,17.0,,
+2026-12-14,provider:i-space,i-Space,launches,provider,People's Republic of China,0,1,17.0,,
+2026-12-14,provider:indian-space-research-organization,Indian Space Research Organization,launches,provider,India,0,0,48.0,,
+2026-12-14,provider:japan-aerospace-exploration-agency,Japan Aerospace Exploration Agency,launches,provider,Japan,0,0,49.15,,
+2026-12-14,provider:mitsubishi-heavy-industries,Mitsubishi Heavy Industries,launches,provider,Japan,0,1,27.96,,
+2026-12-14,provider:orienspace-technology,Orienspace Technology,launches,provider,Haiyang Oriental Spaceport,0,1,17.0,,
+2026-12-14,provider:rocket-lab,Rocket Lab,launches,provider,New Zealand,2,7,0.51,,
+2026-12-14,provider:skyroot-aerospace,Skyroot Aerospace,launches,provider,India,0,1,17.0,,
+2026-12-14,provider:space-one,Space One,launches,provider,Japan,0,0,39.25,,
+2026-12-14,provider:spacex,SpaceX,launches,provider,USA,4,13,0.09,,
+2026-12-14,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,0,31.0,,
