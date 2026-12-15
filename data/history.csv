@@ -1229,7 +1229,7 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-12-15,provider:japan-aerospace-exploration-agency,Japan Aerospace Exploration Agency,launches,provider,Japan,0,0,48.15,,
 2026-12-15,provider:mitsubishi-heavy-industries,Mitsubishi Heavy Industries,launches,provider,Japan,0,1,26.96,,
 2026-12-15,provider:orienspace-technology,Orienspace Technology,launches,provider,Haiyang Oriental Spaceport,0,1,16.0,,
-2026-12-15,provider:rocket-lab,Rocket Lab,launches,provider,New Zealand,1,6,1.73,,
+2026-12-15,provider:rocket-lab,Rocket Lab,launches,provider,USA,1,5,1.73,,
 2026-12-15,provider:skyroot-aerospace,Skyroot Aerospace,launches,provider,India,0,1,16.0,,
 2026-12-15,provider:space-one,Space One,launches,provider,Japan,0,0,38.25,,
 2026-12-15,provider:spacex,SpaceX,launches,provider,USA,4,12,2.1,,
