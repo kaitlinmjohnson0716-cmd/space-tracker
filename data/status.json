@@ -1,19 +1,24 @@
 {
-  "run_time": "2026-12-17T12:56:34Z",
+  "run_time": "2026-12-17T22:06:16Z",
   "first_run_date": "2026-11-05",
   "days_with_success": 43,
-  "items": 28,
+  "items": 25,
   "new_today": [
+    "provider:expace",
     "provider:firefly-aerospace"
   ],
   "gone_today": [
-    "provider:cas-space"
+    "provider:blue-origin",
+    "provider:cas-space",
+    "provider:deep-blue-aerospace",
+    "provider:i-space",
+    "provider:orienspace-technology"
   ],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 18
+      "count": 15
     },
     {
       "name": "crew",
