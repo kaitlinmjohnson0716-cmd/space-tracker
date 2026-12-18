@@ -1,24 +1,17 @@
 {
-  "run_time": "2026-12-17T22:06:16Z",
+  "run_time": "2026-12-18T12:37:27Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 43,
-  "items": 25,
+  "days_with_success": 44,
+  "items": 26,
   "new_today": [
-    "provider:expace",
-    "provider:firefly-aerospace"
+    "provider:china-rocket-co-ltd"
   ],
-  "gone_today": [
-    "provider:blue-origin",
-    "provider:cas-space",
-    "provider:deep-blue-aerospace",
-    "provider:i-space",
-    "provider:orienspace-technology"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 15
+      "count": 16
     },
     {
       "name": "crew",
