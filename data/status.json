@@ -1,12 +1,10 @@
 {
-  "run_time": "2026-12-20T21:37:38Z",
+  "run_time": "2026-12-21T15:04:25Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 46,
+  "days_with_success": 47,
   "items": 24,
   "new_today": [],
-  "gone_today": [
-    "provider:agency-for-defense-development"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
