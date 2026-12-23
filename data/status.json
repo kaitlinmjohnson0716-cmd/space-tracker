@@ -1,17 +1,15 @@
 {
-  "run_time": "2026-12-23T13:40:25Z",
+  "run_time": "2026-12-23T22:57:29Z",
   "first_run_date": "2026-11-05",
   "days_with_success": 49,
-  "items": 23,
+  "items": 24,
   "new_today": [],
-  "gone_today": [
-    "provider:russian-space-forces"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "name": "crew",
