@@ -1457,3 +1457,27 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-12-24,provider:space-one,Space One,launches,provider,Japan,0,1,29.25,,
 2026-12-24,provider:spacex,SpaceX,launches,provider,USA,2,3,2.8,,
 2026-12-24,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,1,26.82,,
+2026-12-25,astro:582,Jessica Watkins,crew,astronaut,National Aeronautics and Space Administration,,,,254.52,0.0
+2026-12-25,astro:642,Joshua Kutryk,crew,astronaut,Canadian Space Agency,,,,83.97,14.17
+2026-12-25,astro:649,Anna Kikina,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,320.41,0.0
+2026-12-25,astro:650,Pyotr Dubrov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,518.15,29.82
+2026-12-25,astro:684,Tang Hongbo,crew,astronaut,China National Space Administration,,,,309.04,22.22
+2026-12-25,astro:710,Luke Delaney,crew,astronaut,National Aeronautics and Space Administration,,,,83.97,0.0
+2026-12-25,astro:713,Anil Menon,crew,astronaut,National Aeronautics and Space Administration,,,,162.99,33.65
+2026-12-25,astro:764,Zhu Yangzhu,crew,astronaut,China National Space Administration,,,,367.92,13.4
+2026-12-25,astro:915,Sergey Teteryatnikov,crew,astronaut,Russian Federal Space Agency (ROSCOSMOS),,,,83.97,0.0
+2026-12-25,astro:925,Wu Yi,crew,astronaut,China National Space Administration,,,,29.59,0.0
+2026-12-25,provider:arianespace,Arianespace,launches,provider,French Guiana,0,0,37.0,,
+2026-12-25,provider:astra-space,Astra Space,launches,provider,USA,0,0,37.0,,
+2026-12-25,provider:avio-s-p-a,Avio S.p.A,launches,provider,French Guiana,1,1,3.41,,
+2026-12-25,provider:china-aerospace-science-and-technology-corporation,China Aerospace Science and Technology Corporation,launches,provider,People's Republic of China,1,2,1.49,,
+2026-12-25,provider:china-rocket-co-ltd,China Rocket Co. Ltd.,launches,provider,Haiyang Oriental Spaceport,1,1,2.03,,
+2026-12-25,provider:firefly-aerospace,Firefly Aerospace,launches,provider,USA,0,0,52.0,,
+2026-12-25,provider:indian-space-research-organization,Indian Space Research Organization,launches,provider,India,0,0,37.0,,
+2026-12-25,provider:japan-aerospace-exploration-agency,Japan Aerospace Exploration Agency,launches,provider,Japan,0,0,38.15,,
+2026-12-25,provider:mitsubishi-heavy-industries,Mitsubishi Heavy Industries,launches,provider,Japan,0,1,16.96,,
+2026-12-25,provider:rocket-lab,Rocket Lab,launches,provider,New Zealand,1,1,2.51,,
+2026-12-25,provider:russian-space-forces,Russian Space Forces,launches,provider,Russian Federation,1,1,6.0,,
+2026-12-25,provider:space-one,Space One,launches,provider,Japan,0,1,28.25,,
+2026-12-25,provider:spacex,SpaceX,launches,provider,USA,2,3,1.8,,
+2026-12-25,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,1,25.82,,
