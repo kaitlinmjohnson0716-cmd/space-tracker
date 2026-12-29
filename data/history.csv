@@ -1569,5 +1569,5 @@ date,item_id,item,source,kind,group,launches_next_7d,launches_next_30d,days_to_n
 2026-12-29,provider:mitsubishi-heavy-industries,Mitsubishi Heavy Industries,launches,provider,Japan,0,1,12.96,,
 2026-12-29,provider:rocket-lab,Rocket Lab,launches,provider,New Zealand,0,0,31.0,,
 2026-12-29,provider:space-one,Space One,launches,provider,Japan,0,1,24.25,,
-2026-12-29,provider:spacex,SpaceX,launches,provider,USA,2,2,1.06,,
+2026-12-29,provider:spacex,SpaceX,launches,provider,USA,1,2,4.73,,
 2026-12-29,provider:united-launch-alliance,United Launch Alliance,launches,provider,USA,0,1,21.82,,
