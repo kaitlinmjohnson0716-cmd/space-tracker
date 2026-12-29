@@ -1,17 +1,17 @@
 {
-  "run_time": "2026-12-28T16:29:19Z",
+  "run_time": "2026-12-29T01:55:08Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 54,
-  "items": 22,
+  "days_with_success": 55,
+  "items": 21,
   "new_today": [],
   "gone_today": [
-    "provider:china-rocket-co-ltd"
+    "provider:avio-s-p-a"
   ],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "crew",
