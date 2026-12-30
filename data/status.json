@@ -1,17 +1,17 @@
 {
-  "run_time": "2026-12-29T23:39:42Z",
+  "run_time": "2026-12-30T14:13:26Z",
   "first_run_date": "2026-11-05",
-  "days_with_success": 55,
-  "items": 21,
-  "new_today": [],
-  "gone_today": [
-    "provider:avio-s-p-a"
+  "days_with_success": 56,
+  "items": 22,
+  "new_today": [
+    "provider:blue-origin"
   ],
+  "gone_today": [],
   "sources": [
     {
       "name": "launches",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "crew",
